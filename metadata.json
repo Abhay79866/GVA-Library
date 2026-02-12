@@ -1,0 +1,7 @@
+{
+  "name": "GVA Library",
+  "description": "A premium study environment web application with interactive features, service showcases, and a seamless booking journey.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
